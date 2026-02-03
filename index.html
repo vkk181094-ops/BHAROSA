@@ -42,6 +42,10 @@ function sendLocation(){
  if(navigator.geolocation){
 
   navigator.geolocation.getCurrentPosition(function(pos){
+},{
+ enableHighAccuracy:true
+});
+
 
    let data = {
     lat: pos.coords.latitude,
